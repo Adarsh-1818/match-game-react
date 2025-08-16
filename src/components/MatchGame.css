@@ -1,0 +1,135 @@
+/* MatchGame.css */
+
+.match-game-container {
+  font-family: 'Roboto', sans-serif;
+  background-color: #ffffff;
+  padding: 20px;
+  text-align: center;
+  min-height: 100vh;
+}
+
+.score-timer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.score-timer img {
+  width: 120px;
+}
+
+.score-timer div {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.match-image {
+  width: 300px;
+  height: 300px;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+
+.tabs-container {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+  gap: 15px;
+}
+
+.tabs-container li {
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #f1f5f9;
+  font-weight: 500;
+  transition: background-color 0.3s;
+}
+
+.tabs-container li.active-tab {
+  background-color: #0b69ff;
+  color: #ffffff;
+}
+
+.thumbnails-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+  gap: 15px;
+}
+
+.thumbnails-container img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  cursor: pointer;
+  border-radius: 5px;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+
+.thumbnails-container img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* ScoreCard styles */
+.score-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  background-color: #f1f5f9;
+  border-radius: 10px;
+  margin-top: 50px;
+}
+
+.score-card img {
+  width: 150px;
+  margin-bottom: 20px;
+}
+
+.score-card h1 {
+  font-size: 48px;
+  margin: 10px 0;
+}
+
+.score-card p {
+  font-size: 20px;
+  margin: 0;
+}
+
+.score-card button {
+  margin-top: 20px;
+  padding: 10px 25px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #0b69ff;
+  color: white;
+  transition: background-color 0.3s;
+}
+
+.score-card button:hover {
+  background-color: #0848c4;
+}
+
+.score-card button img {
+  width: 20px;
+  height: 20px;
+}
